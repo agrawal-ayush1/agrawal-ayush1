@@ -1,0 +1,115 @@
+{
+  "username": "agrawal-ayush1",
+  "name": "Ayush",
+  "role": "",
+  "location": "Bengaluru, India",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "feat: building ClauseVault RAG & AI agent runtimes",
+      "date": "today"
+    },
+    {
+      "message": "chore: solving DSA (750+ problems) & systems design",
+      "date": "this week"
+    },
+    {
+      "message": "ship: RailSync railway scheduler for SIH 2026",
+      "date": "last month"
+    },
+    {
+      "message": "init: started coding in C/C++, Python & web dev",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "C", "icon": "c" },
+    { "name": "Python", "icon": "python" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "NumPy", "icon": "numpy" },
+    { "name": "Pandas", "icon": "pandas" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Wireshark", "icon": "wireshark" }
+  ],
+  "projects": [
+    {
+      "name": "secondbrain-runtime",
+      "url": "https://github.com/agrawal-ayush1/secondbrain-runtime",
+      "description": "Resource orchestration controller for concurrent AI agents with dynamic rerouting.",
+      "language": "TypeScript",
+      "tags": ["AI Agents", "FastAPI", "React"]
+    },
+    {
+      "name": "RailSync",
+      "url": "https://github.com/agrawal-ayush1/RailSync",
+      "description": "Multi-department railway maintenance block planner powered by OR-Tools CP-SAT.",
+      "language": "TypeScript",
+      "tags": ["OR-Tools", "TypeScript", "Python"]
+    },
+    {
+      "name": "ClauseVault_11-12-26",
+      "url": "https://github.com/agrawal-ayush1/ClauseVault_11-12-26",
+      "description": "RAG system for intelligent legal clause extraction and semantic document search.",
+      "language": "TypeScript",
+      "tags": ["RAG", "TypeScript", "Python"]
+    },
+    {
+      "name": "AgriSmart-IoT",
+      "url": "https://github.com/agrawal-ayush1/AgriSmart-IoT",
+      "description": "Smart irrigation IoT dashboard with ESP32 soil sensors and predictive watering.",
+      "language": "JavaScript",
+      "tags": ["ESP32", "IoT", "React"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "icon": "instagram",
+      "handle": "instagram.com",
+      "url": "https://instagram.com/"
+    },
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "handle": "@agrawal-ayush1",
+      "url": "https://github.com/agrawal-ayush1"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "handle": "ayush-agrawal-rit",
+      "url": "https://www.linkedin.com/in/ayush-agrawal-rit"
+    },
+    {
+      "label": "Email",
+      "icon": "gmail",
+      "handle": "ayushagra2005@gmail.com",
+      "url": "mailto:ayushagra2005@gmail.com"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
