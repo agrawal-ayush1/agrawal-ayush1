@@ -28,6 +28,7 @@ query ($login: String!) {
     }
     contributionsCollection {
       totalCommitContributions
+      restrictedContributionsCount
       totalPullRequestContributions
       totalIssueContributions
       totalPullRequestReviewContributions
@@ -155,7 +156,9 @@ async function main() {
     fetchedAt: new Date().toISOString(),
     username: user.login,
     stats: {
-      commits: user.contributionsCollection.totalCommitContributions ?? 0,
+      commits:
+        (user.contributionsCollection.totalCommitContributions ?? 0) +
+        (user.contributionsCollection.restrictedContributionsCount ?? 0),
       pullRequests: user.pullRequests.totalCount ?? user.contributionsCollection.totalPullRequestContributions ?? 0,
       issues: user.issues.totalCount ?? user.contributionsCollection.totalIssueContributions ?? 0,
       stars: totalStars,

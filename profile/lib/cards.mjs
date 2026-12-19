@@ -583,7 +583,7 @@ export async function renderStatsCard({ data, palette, fonts }) {
 
   const badge = data.isSample
     ? renderSampleBadge(508, 18, palette)
-    : `<text x="602" y="34" font-size="12" text-anchor="end" fill="${palette.secondary}">${s.followers} followers · log scale</text>`;
+    : `<text x="602" y="34" font-size="12" text-anchor="end" fill="${palette.secondary}">${s.followers} ${s.followers === 1 ? 'follower' : 'followers'} · log scale</text>`;
 
   const body = `
     <rect x="24" y="22" width="12" height="12" rx="2.5" fill="${palette.squares[3]}"/>
