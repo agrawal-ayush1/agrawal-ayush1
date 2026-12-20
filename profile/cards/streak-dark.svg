@@ -131,35 +131,35 @@
   
     <rect x="24" y="22" width="12" height="12" rx="2.5" fill="#E1141A"/>
     <text x="44" y="33" font-size="15" font-weight="700" fill="#FBF3EC">CONTRIBUTION STREAK</text>
-    <text x="1252" y="34" font-size="12" text-anchor="end" fill="#A98F8B">Dec 14, 2025 – Dec 19, 2026</text>
+    <text x="1252" y="34" font-size="12" text-anchor="end" fill="#A98F8B">Dec 21, 2025 – Dec 20, 2026</text>
 
     <text x="26" y="105" font-size="10.5" fill="#A98F8B">Mon</text>
     <text x="26" y="135" font-size="10.5" fill="#A98F8B">Wed</text>
     <text x="26" y="165" font-size="10.5" fill="#A98F8B">Fri</text>
     <text x="64" y="72" font-size="11" fill="#A98F8B">Dec</text>
-<text x="109" y="72" font-size="11" fill="#A98F8B">Jan</text>
-<text x="169" y="72" font-size="11" fill="#A98F8B">Feb</text>
-<text x="229" y="72" font-size="11" fill="#A98F8B">Mar</text>
-<text x="304" y="72" font-size="11" fill="#A98F8B">Apr</text>
-<text x="364" y="72" font-size="11" fill="#A98F8B">May</text>
-<text x="439" y="72" font-size="11" fill="#A98F8B">Jun</text>
-<text x="499" y="72" font-size="11" fill="#A98F8B">Jul</text>
-<text x="559" y="72" font-size="11" fill="#A98F8B">Aug</text>
-<text x="634" y="72" font-size="11" fill="#A98F8B">Sep</text>
-<text x="694" y="72" font-size="11" fill="#A98F8B">Oct</text>
-<text x="754" y="72" font-size="11" fill="#A98F8B">Nov</text>
-<text x="829" y="72" font-size="11" fill="#A98F8B">Dec</text>
+<text x="94" y="72" font-size="11" fill="#A98F8B">Jan</text>
+<text x="154" y="72" font-size="11" fill="#A98F8B">Feb</text>
+<text x="214" y="72" font-size="11" fill="#A98F8B">Mar</text>
+<text x="289" y="72" font-size="11" fill="#A98F8B">Apr</text>
+<text x="349" y="72" font-size="11" fill="#A98F8B">May</text>
+<text x="424" y="72" font-size="11" fill="#A98F8B">Jun</text>
+<text x="484" y="72" font-size="11" fill="#A98F8B">Jul</text>
+<text x="544" y="72" font-size="11" fill="#A98F8B">Aug</text>
+<text x="619" y="72" font-size="11" fill="#A98F8B">Sep</text>
+<text x="679" y="72" font-size="11" fill="#A98F8B">Oct</text>
+<text x="739" y="72" font-size="11" fill="#A98F8B">Nov</text>
+<text x="814" y="72" font-size="11" fill="#A98F8B">Dec</text>
     <rect class="cal-sq cw-0" x="64" y="82" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-0" x="64" y="97" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-0" x="64" y="112" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-0" x="64" y="127" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect class="cal-sq cw-0" x="64" y="112" width="12" height="12" rx="2.5" fill="#E1141A"/>
+<rect class="cal-sq cw-0" x="64" y="127" width="12" height="12" rx="2.5" fill="#FF5A5E"/>
 <rect class="cal-sq cw-0" x="64" y="142" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-0" x="64" y="157" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-0" x="64" y="172" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-1" x="79" y="82" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-1" x="79" y="97" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-1" x="79" y="112" width="12" height="12" rx="2.5" fill="#E1141A"/>
-<rect class="cal-sq cw-1" x="79" y="127" width="12" height="12" rx="2.5" fill="#FF5A5E"/>
+<rect class="cal-sq cw-1" x="79" y="112" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect class="cal-sq cw-1" x="79" y="127" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-1" x="79" y="142" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-1" x="79" y="157" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-1" x="79" y="172" width="12" height="12" rx="2.5" fill="#24100F"/>
@@ -246,27 +246,27 @@
 <rect class="cal-sq cw-13" x="259" y="127" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-13" x="259" y="142" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-13" x="259" y="157" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-13" x="259" y="172" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect class="cal-sq cw-13" x="259" y="172" width="12" height="12" rx="2.5" fill="#E1141A"/>
 <rect class="cal-sq cw-14" x="274" y="82" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-14" x="274" y="97" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-14" x="274" y="112" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-14" x="274" y="127" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-14" x="274" y="142" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-14" x="274" y="157" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-14" x="274" y="172" width="12" height="12" rx="2.5" fill="#E1141A"/>
+<rect class="cal-sq cw-14" x="274" y="172" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-15" x="289" y="82" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-15" x="289" y="97" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-15" x="289" y="112" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-15" x="289" y="127" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-15" x="289" y="142" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-15" x="289" y="157" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect class="cal-sq cw-15" x="289" y="142" width="12" height="12" rx="2.5" fill="#5A0D12"/>
+<rect class="cal-sq cw-15" x="289" y="157" width="12" height="12" rx="2.5" fill="#E1141A"/>
 <rect class="cal-sq cw-15" x="289" y="172" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-16" x="304" y="82" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-16" x="304" y="97" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-16" x="304" y="112" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-16" x="304" y="127" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-16" x="304" y="142" width="12" height="12" rx="2.5" fill="#5A0D12"/>
-<rect class="cal-sq cw-16" x="304" y="157" width="12" height="12" rx="2.5" fill="#E1141A"/>
+<rect class="cal-sq cw-16" x="304" y="142" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect class="cal-sq cw-16" x="304" y="157" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-16" x="304" y="172" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-17" x="319" y="82" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-17" x="319" y="97" width="12" height="12" rx="2.5" fill="#24100F"/>
@@ -288,21 +288,21 @@
 <rect class="cal-sq cw-19" x="349" y="127" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-19" x="349" y="142" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-19" x="349" y="157" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-19" x="349" y="172" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-20" x="364" y="82" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect class="cal-sq cw-19" x="349" y="172" width="12" height="12" rx="2.5" fill="#9A1218"/>
+<rect class="cal-sq cw-20" x="364" y="82" width="12" height="12" rx="2.5" fill="#5A0D12"/>
 <rect class="cal-sq cw-20" x="364" y="97" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-20" x="364" y="112" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-20" x="364" y="127" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-20" x="364" y="142" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-20" x="364" y="157" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-20" x="364" y="172" width="12" height="12" rx="2.5" fill="#9A1218"/>
-<rect class="cal-sq cw-21" x="379" y="82" width="12" height="12" rx="2.5" fill="#5A0D12"/>
+<rect class="cal-sq cw-20" x="364" y="172" width="12" height="12" rx="2.5" fill="#E1141A"/>
+<rect class="cal-sq cw-21" x="379" y="82" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-21" x="379" y="97" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-21" x="379" y="112" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-21" x="379" y="127" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-21" x="379" y="142" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-21" x="379" y="157" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-21" x="379" y="172" width="12" height="12" rx="2.5" fill="#E1141A"/>
+<rect class="cal-sq cw-21" x="379" y="172" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-22" x="394" y="82" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-22" x="394" y="97" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-22" x="394" y="112" width="12" height="12" rx="2.5" fill="#24100F"/>
@@ -413,39 +413,39 @@
 <rect class="cal-sq cw-37" x="619" y="112" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-37" x="619" y="127" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-37" x="619" y="142" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-37" x="619" y="157" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect class="cal-sq cw-37" x="619" y="157" width="12" height="12" rx="2.5" fill="#E1141A"/>
 <rect class="cal-sq cw-37" x="619" y="172" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-38" x="634" y="82" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-38" x="634" y="97" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-38" x="634" y="112" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-38" x="634" y="127" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-38" x="634" y="142" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-38" x="634" y="157" width="12" height="12" rx="2.5" fill="#E1141A"/>
+<rect class="cal-sq cw-38" x="634" y="157" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-38" x="634" y="172" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-39" x="649" y="82" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-39" x="649" y="97" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-39" x="649" y="112" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect class="cal-sq cw-39" x="649" y="97" width="12" height="12" rx="2.5" fill="#9A1218"/>
+<rect class="cal-sq cw-39" x="649" y="112" width="12" height="12" rx="2.5" fill="#FF5A5E"/>
 <rect class="cal-sq cw-39" x="649" y="127" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-39" x="649" y="142" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-39" x="649" y="157" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-39" x="649" y="172" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-40" x="664" y="82" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-40" x="664" y="97" width="12" height="12" rx="2.5" fill="#9A1218"/>
-<rect class="cal-sq cw-40" x="664" y="112" width="12" height="12" rx="2.5" fill="#FF5A5E"/>
-<rect class="cal-sq cw-40" x="664" y="127" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-40" x="664" y="142" width="12" height="12" rx="2.5" fill="#5A0D12"/>
-<rect class="streak-sq ss-0" x="664" y="142" width="12" height="12" rx="2.5" fill="#FF8A8D" stroke="#FBF3EC" stroke-width="1.2"/>
-<rect class="cal-sq cw-40" x="664" y="157" width="12" height="12" rx="2.5" fill="#5A0D12"/>
-<rect class="streak-sq ss-1" x="664" y="157" width="12" height="12" rx="2.5" fill="#FF8A8D" stroke="#FBF3EC" stroke-width="1.2"/>
-<rect class="cal-sq cw-40" x="664" y="172" width="12" height="12" rx="2.5" fill="#E1141A"/>
-<rect class="streak-sq ss-2" x="664" y="172" width="12" height="12" rx="2.5" fill="#FF8A8D" stroke="#FBF3EC" stroke-width="1.2"/>
-<rect class="cal-sq cw-41" x="679" y="82" width="12" height="12" rx="2.5" fill="#FF5A5E"/>
-<rect class="streak-sq ss-3" x="679" y="82" width="12" height="12" rx="2.5" fill="#FF8A8D" stroke="#FBF3EC" stroke-width="1.2"/>
-<rect class="cal-sq cw-41" x="679" y="97" width="12" height="12" rx="2.5" fill="#E1141A"/>
-<rect class="streak-sq ss-4" x="679" y="97" width="12" height="12" rx="2.5" fill="#FF8A8D" stroke="#FBF3EC" stroke-width="1.2"/>
+<rect class="cal-sq cw-39" x="649" y="142" width="12" height="12" rx="2.5" fill="#5A0D12"/>
+<rect class="streak-sq ss-0" x="649" y="142" width="12" height="12" rx="2.5" fill="#FF8A8D" stroke="#FBF3EC" stroke-width="1.2"/>
+<rect class="cal-sq cw-39" x="649" y="157" width="12" height="12" rx="2.5" fill="#5A0D12"/>
+<rect class="streak-sq ss-1" x="649" y="157" width="12" height="12" rx="2.5" fill="#FF8A8D" stroke="#FBF3EC" stroke-width="1.2"/>
+<rect class="cal-sq cw-39" x="649" y="172" width="12" height="12" rx="2.5" fill="#E1141A"/>
+<rect class="streak-sq ss-2" x="649" y="172" width="12" height="12" rx="2.5" fill="#FF8A8D" stroke="#FBF3EC" stroke-width="1.2"/>
+<rect class="cal-sq cw-40" x="664" y="82" width="12" height="12" rx="2.5" fill="#FF5A5E"/>
+<rect class="streak-sq ss-3" x="664" y="82" width="12" height="12" rx="2.5" fill="#FF8A8D" stroke="#FBF3EC" stroke-width="1.2"/>
+<rect class="cal-sq cw-40" x="664" y="97" width="12" height="12" rx="2.5" fill="#E1141A"/>
+<rect class="streak-sq ss-4" x="664" y="97" width="12" height="12" rx="2.5" fill="#FF8A8D" stroke="#FBF3EC" stroke-width="1.2"/>
+<rect class="cal-sq cw-40" x="664" y="112" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect class="cal-sq cw-40" x="664" y="127" width="12" height="12" rx="2.5" fill="#FF5A5E"/>
+<rect class="cal-sq cw-40" x="664" y="142" width="12" height="12" rx="2.5" fill="#E1141A"/>
+<rect class="cal-sq cw-40" x="664" y="157" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect class="cal-sq cw-40" x="664" y="172" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect class="cal-sq cw-41" x="679" y="82" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect class="cal-sq cw-41" x="679" y="97" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-41" x="679" y="112" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-41" x="679" y="127" width="12" height="12" rx="2.5" fill="#FF5A5E"/>
-<rect class="cal-sq cw-41" x="679" y="142" width="12" height="12" rx="2.5" fill="#E1141A"/>
+<rect class="cal-sq cw-41" x="679" y="127" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect class="cal-sq cw-41" x="679" y="142" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-41" x="679" y="157" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-41" x="679" y="172" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-42" x="694" y="82" width="12" height="12" rx="2.5" fill="#24100F"/>
@@ -464,25 +464,25 @@
 <rect class="cal-sq cw-43" x="709" y="172" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-44" x="724" y="82" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-44" x="724" y="97" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-44" x="724" y="112" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect class="cal-sq cw-44" x="724" y="112" width="12" height="12" rx="2.5" fill="#FF5A5E"/>
 <rect class="cal-sq cw-44" x="724" y="127" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-44" x="724" y="142" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-44" x="724" y="157" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-44" x="724" y="172" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-45" x="739" y="82" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-45" x="739" y="97" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-45" x="739" y="112" width="12" height="12" rx="2.5" fill="#FF5A5E"/>
-<rect class="cal-sq cw-45" x="739" y="127" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-45" x="739" y="142" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-45" x="739" y="157" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-45" x="739" y="172" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect class="cal-sq cw-45" x="739" y="112" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect class="cal-sq cw-45" x="739" y="127" width="12" height="12" rx="2.5" fill="#9A1218"/>
+<rect class="cal-sq cw-45" x="739" y="142" width="12" height="12" rx="2.5" fill="#9A1218"/>
+<rect class="cal-sq cw-45" x="739" y="157" width="12" height="12" rx="2.5" fill="#E1141A"/>
+<rect class="cal-sq cw-45" x="739" y="172" width="12" height="12" rx="2.5" fill="#5A0D12"/>
 <rect class="cal-sq cw-46" x="754" y="82" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-46" x="754" y="97" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-46" x="754" y="112" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-46" x="754" y="127" width="12" height="12" rx="2.5" fill="#9A1218"/>
-<rect class="cal-sq cw-46" x="754" y="142" width="12" height="12" rx="2.5" fill="#9A1218"/>
-<rect class="cal-sq cw-46" x="754" y="157" width="12" height="12" rx="2.5" fill="#E1141A"/>
-<rect class="cal-sq cw-46" x="754" y="172" width="12" height="12" rx="2.5" fill="#5A0D12"/>
+<rect class="cal-sq cw-46" x="754" y="127" width="12" height="12" rx="2.5" fill="#5A0D12"/>
+<rect class="cal-sq cw-46" x="754" y="142" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect class="cal-sq cw-46" x="754" y="157" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect class="cal-sq cw-46" x="754" y="172" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-47" x="769" y="82" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-47" x="769" y="97" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-47" x="769" y="112" width="12" height="12" rx="2.5" fill="#24100F"/>
@@ -490,41 +490,35 @@
 <rect class="cal-sq cw-47" x="769" y="142" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-47" x="769" y="157" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-47" x="769" y="172" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-48" x="784" y="82" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect class="cal-sq cw-48" x="784" y="82" width="12" height="12" rx="2.5" fill="#5A0D12"/>
 <rect class="cal-sq cw-48" x="784" y="97" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-48" x="784" y="112" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-48" x="784" y="127" width="12" height="12" rx="2.5" fill="#5A0D12"/>
+<rect class="cal-sq cw-48" x="784" y="127" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-48" x="784" y="142" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-48" x="784" y="157" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-48" x="784" y="172" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-49" x="799" y="82" width="12" height="12" rx="2.5" fill="#5A0D12"/>
-<rect class="cal-sq cw-49" x="799" y="97" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect class="cal-sq cw-49" x="799" y="82" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect class="cal-sq cw-49" x="799" y="97" width="12" height="12" rx="2.5" fill="#5A0D12"/>
 <rect class="cal-sq cw-49" x="799" y="112" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-49" x="799" y="127" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-49" x="799" y="142" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-49" x="799" y="157" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-49" x="799" y="172" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-50" x="814" y="82" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-50" x="814" y="97" width="12" height="12" rx="2.5" fill="#5A0D12"/>
+<rect class="cal-sq cw-50" x="814" y="97" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-50" x="814" y="112" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-50" x="814" y="127" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-50" x="814" y="142" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-50" x="814" y="157" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-50" x="814" y="172" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-51" x="829" y="82" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect class="cal-sq cw-50" x="814" y="142" width="12" height="12" rx="2.5" fill="#5A0D12"/>
+<rect class="cal-sq cw-50" x="814" y="157" width="12" height="12" rx="2.5" fill="#E1141A"/>
+<rect class="cal-sq cw-50" x="814" y="172" width="12" height="12" rx="2.5" fill="#FF5A5E"/>
+<rect class="cal-sq cw-51" x="829" y="82" width="12" height="12" rx="2.5" fill="#9A1218"/>
 <rect class="cal-sq cw-51" x="829" y="97" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-51" x="829" y="112" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-51" x="829" y="127" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-51" x="829" y="142" width="12" height="12" rx="2.5" fill="#5A0D12"/>
-<rect class="cal-sq cw-51" x="829" y="157" width="12" height="12" rx="2.5" fill="#E1141A"/>
-<rect class="cal-sq cw-51" x="829" y="172" width="12" height="12" rx="2.5" fill="#FF5A5E"/>
-<rect class="cal-sq cw-52" x="844" y="82" width="12" height="12" rx="2.5" fill="#9A1218"/>
-<rect class="cal-sq cw-52" x="844" y="97" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-52" x="844" y="112" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-52" x="844" y="127" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-52" x="844" y="142" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-52" x="844" y="157" width="12" height="12" rx="2.5" fill="#24100F"/>
-<rect class="cal-sq cw-52" x="844" y="172" width="12" height="12" rx="2.5" fill="#E1141A"/>
+<rect class="cal-sq cw-51" x="829" y="142" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect class="cal-sq cw-51" x="829" y="157" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect class="cal-sq cw-51" x="829" y="172" width="12" height="12" rx="2.5" fill="#E1141A"/>
+<rect class="cal-sq cw-52" x="844" y="82" width="12" height="12" rx="2.5" fill="#24100F"/>
 
     <g transform="translate(64, 206)">
       <text x="0" y="11" font-size="10.5" fill="#A98F8B">Less</text>
@@ -537,7 +531,7 @@
     <g class="stat-panel sp-0">
       <rect x="890" y="58" width="362" height="52" rx="8" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
       <text x="904" y="79" font-size="11" font-weight="700" fill="#A98F8B">TOTAL CONTRIBUTIONS</text>
-      <text x="904" y="99" font-size="11" fill="#A98F8B">Dec 14, 2025 – Dec 19, 2026</text>
+      <text x="904" y="99" font-size="11" fill="#A98F8B">Dec 21, 2025 – Dec 20, 2026</text>
       <text x="1238" y="92" font-size="22" font-weight="700" text-anchor="end" fill="#FBF3EC">116</text>
     </g>
 
