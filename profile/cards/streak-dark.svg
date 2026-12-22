@@ -131,7 +131,7 @@
   
     <rect x="24" y="22" width="12" height="12" rx="2.5" fill="#E1141A"/>
     <text x="44" y="33" font-size="15" font-weight="700" fill="#FBF3EC">CONTRIBUTION STREAK</text>
-    <text x="1252" y="34" font-size="12" text-anchor="end" fill="#A98F8B">Dec 21, 2025 – Dec 21, 2026</text>
+    <text x="1252" y="34" font-size="12" text-anchor="end" fill="#A98F8B">Dec 21, 2025 – Dec 22, 2026</text>
 
     <text x="26" y="105" font-size="10.5" fill="#A98F8B">Mon</text>
     <text x="26" y="135" font-size="10.5" fill="#A98F8B">Wed</text>
@@ -520,6 +520,7 @@
 <rect class="cal-sq cw-51" x="829" y="172" width="12" height="12" rx="2.5" fill="#E1141A"/>
 <rect class="cal-sq cw-52" x="844" y="82" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="cal-sq cw-52" x="844" y="97" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect class="cal-sq cw-52" x="844" y="112" width="12" height="12" rx="2.5" fill="#24100F"/>
 
     <g transform="translate(64, 206)">
       <text x="0" y="11" font-size="10.5" fill="#A98F8B">Less</text>
@@ -532,7 +533,7 @@
     <g class="stat-panel sp-0">
       <rect x="890" y="58" width="362" height="52" rx="8" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
       <text x="904" y="79" font-size="11" font-weight="700" fill="#A98F8B">TOTAL CONTRIBUTIONS</text>
-      <text x="904" y="99" font-size="11" fill="#A98F8B">Dec 21, 2025 – Dec 21, 2026</text>
+      <text x="904" y="99" font-size="11" fill="#A98F8B">Dec 21, 2025 – Dec 22, 2026</text>
       <text x="1238" y="92" font-size="22" font-weight="700" text-anchor="end" fill="#FBF3EC">116</text>
     </g>
 
